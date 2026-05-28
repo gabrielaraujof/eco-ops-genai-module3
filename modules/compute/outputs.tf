@@ -8,6 +8,11 @@ output "alb_dns_name" {
   value       = aws_lb.this.dns_name
 }
 
+output "alb_zone_id" {
+  description = "Zone ID do ALB para criar registros DNS"
+  value       = aws_lb.this.zone_id
+}
+
 output "asg_name" {
   description = "Nome do Auto Scaling Group"
   value       = aws_autoscaling_group.this.name
