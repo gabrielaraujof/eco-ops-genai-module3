@@ -22,3 +22,9 @@ variable "desired_capacity" {
   description = "Capacidade desejada do ASG"
   type        = number
 }
+
+variable "enable_detailed_monitoring" {
+  description = "Habilita CloudWatch detailed monitoring nas instancias EC2"
+  type        = bool
+  default     = false
+}
